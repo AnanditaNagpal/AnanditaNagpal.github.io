@@ -1,0 +1,81 @@
+{
+  "_instructions": "Organize your skills with vibrant colors.",
+  "sectionTitle": "Skills & Technologies",
+  "categories": [
+    {
+      "category": "Programming Languages",
+      "icon": "fas fa-code",
+      "color": "#FF6B6B",
+      "skills": [
+        "Python",
+        "C",
+        "C++",
+        "Go",
+        "SQL",
+        "Scala",
+        "JavaScript"
+      ]
+    },
+    {
+      "category": "Frameworks & Libraries",
+      "icon": "fas fa-toolbox",
+      "color": "#4ECDC4",
+      "skills": [
+        "FastAPI",
+        "Node.js",
+        "TensorFlow",
+        "PyTorch",
+        "OpenCV",
+        "MediaPipe",
+        "LangChain",
+        "Streamlit",
+        "gRPC"
+      ]
+    },
+    {
+      "category": "Tools & Platforms",
+      "icon": "fas fa-wrench",
+      "color": "#FFE66D",
+      "skills": [
+        "Git",
+        "GitHub",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "GitHub Actions",
+        "Postman",
+        "VS Code",
+        "Jupyter Notebook",
+        "NLTK",
+        "SpeechRecognition",
+        "PyAutoGUI",
+        "Apache Flink",
+        "Kafka",
+        "Redis",
+        "MongoDB",
+        "Power BI",
+        "MLflow"
+      ]
+    },
+    {
+      "category": "Technical Skills",
+      "icon": "fas fa-laptop-code",
+      "color": "#A8DADC",
+      "skills": [
+        "Machine Learning",
+        "Deep Learning",
+        "NLP",
+        "Computer Vision",
+        "Multimodal HCI",
+        "Distributed Systems",
+        "Microservices",
+        "Stream Processing",
+        "IoT",
+        "Generative AI",
+        "LLMs",
+        "Bayesian Inference",
+        "Edge Computing"
+      ]
+    }
+  ]
+}

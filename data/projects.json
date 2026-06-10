@@ -1,0 +1,389 @@
+{
+  "_instructions": "Add your projects.",
+  "sectionTitle": "Featured Work",
+  "projects": [
+    {
+      "title": "Predictive Failure Detection in Real-Time Stream Processing Pipelines (Patent)",
+      "description": "Co-invented sub-50ms failover system (vs. 5–30s baseline) using LSTM + Gradient Boosted Tree ensemble (F1 > 0.92), adaptive Bayesian thresholding, and hot-standby orchestration — 60–80% resource cost reduction. Framework-agnostic JVM byte-buddy agent for Flink, Kafka Streams, Spark.",
+      "longDescription": "Co-invented sub-50ms failover system (vs. 5–30s baseline) using LSTM + Gradient Boosted Tree ensemble (F1 > 0.92), adaptive Bayesian thresholding, and hot-standby orchestration — 60–80% resource cost reduction. Framework-agnostic JVM byte-buddy agent for Flink, Kafka Streams, Spark.",
+      "category": "Software Development",
+      "technologies": [
+        "LSTM",
+        "Gradient Boosted Tree",
+        "Bayesian",
+        "JVM",
+        "Flink",
+        "Kafka Streams",
+        "Spark"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": true,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "IoT-Enabled NFC & GPS-Based Dynamic Aadhaar Smartcard (Patent)",
+      "description": "IoT device integrating NFC and live GPS for real-time Aadhaar address authentication and dynamic updating, eliminating manual document submission.",
+      "longDescription": "IoT device integrating NFC and live GPS for real-time Aadhaar address authentication and dynamic updating, eliminating manual document submission.",
+      "category": "Software Development",
+      "technologies": [
+        "IoT",
+        "NFC",
+        "GPS"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "ANNA – Advanced Neural Navigation Assistant",
+      "description": "Software-only multimodal HCI for touchless control via real-time voice + gesture on standard webcam/mic. Voice: ~87% accuracy, 1.2s latency; Gesture (OpenCV + MediaPipe): 91.3% accuracy, 42ms/frame — fully offline.",
+      "longDescription": "Software-only multimodal HCI for touchless control via real-time voice + gesture on standard webcam/mic. Voice: ~87% accuracy, 1.2s latency; Gesture (OpenCV + MediaPipe): 91.3% accuracy, 42ms/frame — fully offline.",
+      "category": "Backend Development",
+      "technologies": [
+        "OpenCV",
+        "MediaPipe"
+      ],
+      "icon": "fas fa-server",
+      "color": "#FFE66D",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Network Health & Anomaly Monitor (NHAM) – Minor Project",
+      "description": "Single-machine monitor (ICMP, DNS, throughput) with EWMA anomaly detection, FastAPI backend, SQLite/PostgreSQL, Streamlit dashboard, Telegram alerting — Dockerised. Guided by Dr. Suresh Kumar Jha, MUJ (Aug–Dec 2025).",
+      "longDescription": "Single-machine monitor (ICMP, DNS, throughput) with EWMA anomaly detection, FastAPI backend, SQLite/PostgreSQL, Streamlit dashboard, Telegram alerting — Dockerised. Guided by Dr. Suresh Kumar Jha, MUJ (Aug–Dec 2025).",
+      "category": "Backend Development",
+      "technologies": [
+        "FastAPI",
+        "SQLite",
+        "PostgreSQL",
+        "Streamlit",
+        "Docker"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#A8DADC",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Real-Time Fraud Detection Pipeline & E2E Kubernetes Microservices",
+      "description": "Scala-based streaming fraud detection with sub-second decisioning; Kubernetes deployment with CI/CD via GitHub Actions, Docker containerisation, and health monitoring.",
+      "longDescription": "Scala-based streaming fraud detection with sub-second decisioning; Kubernetes deployment with CI/CD via GitHub Actions, Docker containerisation, and health monitoring.",
+      "category": "Software Development",
+      "technologies": [
+        "Scala",
+        "Kubernetes",
+        "CI/CD",
+        "GitHub Actions",
+        "Docker"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#B19CD9",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Text Analysis Using NLP + Streamlit",
+      "description": "NLP pipeline (sentiment analysis, keyword extraction, entity recognition) via interactive Streamlit dashboard; modular, reusable components.",
+      "longDescription": "NLP pipeline (sentiment analysis, keyword extraction, entity recognition) via interactive Streamlit dashboard; modular, reusable components.",
+      "category": "Data Science",
+      "technologies": [
+        "NLP",
+        "Streamlit"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#FF8B94",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "Anomaly Detection (Project-Based Learning)",
+      "description": "Benchmarked statistical and ML-based anomaly detection methods; documented comparative findings on accuracy and false-positive rates.",
+      "longDescription": "Benchmarked statistical and ML-based anomaly detection methods; documented comparative findings on accuracy and false-positive rates.",
+      "category": "Development",
+      "technologies": [],
+      "icon": "fas fa-project-diagram",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "",
+      "demo": "",
+      "links": {
+        "github": "",
+        "demo": "",
+        "live": ""
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "e2e-devops-k8s-microservices-pipleline",
+      "description": "Full-featured application built as a learning exercise",
+      "longDescription": "Full-featured application built as a learning exercise",
+      "category": "Data Science",
+      "technologies": [
+        "JavaScript",
+        "CSS",
+        "Go Template",
+        "HTML",
+        "Dockerfile",
+        "HCL"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/e2e-devops-k8s-microservices-pipleline",
+      "demo": "https://github.com/AnanditaNagpal/e2e-devops-k8s-microservices-pipleline",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/e2e-devops-k8s-microservices-pipleline",
+        "demo": "https://github.com/AnanditaNagpal/e2e-devops-k8s-microservices-pipleline",
+        "live": "https://github.com/AnanditaNagpal/e2e-devops-k8s-microservices-pipleline"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "text-analysis-using-nlp-streamlit",
+      "description": "Personal project for exploring modern development practices",
+      "longDescription": "Personal project for exploring modern development practices",
+      "category": "Backend Development",
+      "technologies": [
+        "Python"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#FFE66D",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/text-analysis-using-nlp-streamlit",
+      "demo": "https://github.com/AnanditaNagpal/text-analysis-using-nlp-streamlit",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/text-analysis-using-nlp-streamlit",
+        "demo": "https://github.com/AnanditaNagpal/text-analysis-using-nlp-streamlit",
+        "live": "https://github.com/AnanditaNagpal/text-analysis-using-nlp-streamlit"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "srikarvechalapu.github.io",
+      "description": "Professional portfolio for srikarvechalapu",
+      "longDescription": "Professional portfolio for srikarvechalapu",
+      "category": "Data Science",
+      "technologies": [
+        "JavaScript",
+        "CSS",
+        "Shell",
+        "HTML"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#A8DADC",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/srikarvechalapu.github.io",
+      "demo": "https://github.com/AnanditaNagpal/srikarvechalapu.github.io",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/srikarvechalapu.github.io",
+        "demo": "https://github.com/AnanditaNagpal/srikarvechalapu.github.io",
+        "live": "https://github.com/AnanditaNagpal/srikarvechalapu.github.io"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "anomaly-detection-pbl",
+      "description": "Educational project for mastering software architecture",
+      "longDescription": "Educational project for mastering software architecture",
+      "category": "Backend Development",
+      "technologies": [
+        "Jupyter Notebook",
+        "Python"
+      ],
+      "icon": "fas fa-project-diagram",
+      "color": "#B19CD9",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/anomaly-detection-pbl",
+      "demo": "https://github.com/AnanditaNagpal/anomaly-detection-pbl",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/anomaly-detection-pbl",
+        "demo": "https://github.com/AnanditaNagpal/anomaly-detection-pbl",
+        "live": "https://github.com/AnanditaNagpal/anomaly-detection-pbl"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "real-time-fraud-detection",
+      "description": "Personal development project using industry best practices",
+      "longDescription": "Personal development project using industry best practices",
+      "category": "Backend Development",
+      "technologies": [
+        "Scala",
+        "Java",
+        "Python",
+        "HTML",
+        "Shell",
+        "CSS"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#FF8B94",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/real-time-fraud-detection",
+      "demo": "https://github.com/AnanditaNagpal/real-time-fraud-detection",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/real-time-fraud-detection",
+        "demo": "https://github.com/AnanditaNagpal/real-time-fraud-detection",
+        "live": "https://github.com/AnanditaNagpal/real-time-fraud-detection"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "gatordwelling2",
+      "description": "Interactive application built for continuous learning",
+      "longDescription": "Interactive application built for continuous learning",
+      "category": "Backend Development",
+      "technologies": [
+        "JavaScript",
+        "CSS",
+        "HTML",
+        "Python"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#FF6B6B",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/gatordwelling2",
+      "demo": "https://github.com/AnanditaNagpal/gatordwelling2",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/gatordwelling2",
+        "demo": "https://github.com/AnanditaNagpal/gatordwelling2",
+        "live": "https://github.com/AnanditaNagpal/gatordwelling2"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    },
+    {
+      "title": "ANNA---Advanced-Neural-Navigation-Assistant",
+      "description": "GitHub repository: ANNA---Advanced-Neural-Navigation-Assistant",
+      "longDescription": "GitHub repository: ANNA---Advanced-Neural-Navigation-Assistant",
+      "category": "Backend Development",
+      "technologies": [
+        "Python",
+        "Cython",
+        "C",
+        "C++",
+        "Fortran",
+        "JavaScript",
+        "Meson",
+        "CSS",
+        "Objective-C",
+        "PowerShell",
+        "Roff",
+        "HTML",
+        "Shell",
+        "Go Template",
+        "Lua"
+      ],
+      "icon": "fas fa-brain",
+      "color": "#4ECDC4",
+      "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=600&h=400&q=80&fit=crop",
+      "featured": false,
+      "github": "https://github.com/AnanditaNagpal/ANNA---Advanced-Neural-Navigation-Assistant",
+      "demo": "https://github.com/AnanditaNagpal/ANNA---Advanced-Neural-Navigation-Assistant",
+      "links": {
+        "github": "https://github.com/AnanditaNagpal/ANNA---Advanced-Neural-Navigation-Assistant",
+        "demo": "https://github.com/AnanditaNagpal/ANNA---Advanced-Neural-Navigation-Assistant",
+        "live": "https://github.com/AnanditaNagpal/ANNA---Advanced-Neural-Navigation-Assistant"
+      },
+      "stats": {
+        "status": "Completed",
+        "year": "2026"
+      }
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "_instructions": "Footer section.",
+  "copyright": {
+    "text": "© 2026 Anandita Nagpal. All rights reserved.",
+    "year": "2026",
+    "name": "Anandita Nagpal"
+  },
+  "tagline": "Crafted with passion and dedication",
+  "links": [
+    {
+      "text": "Privacy Policy",
+      "href": "#privacy"
+    },
+    {
+      "text": "Terms of Service",
+      "href": "#terms"
+    }
+  ],
+  "socialLinks": [
+    {
+      "platform": "Email",
+      "url": "mailto:ananditanagpal58@gmail.com",
+      "icon": "fas fa-envelope"
+    }
+  ],
+  "backToTop": {
+    "text": "Back to Top",
+    "icon": "fas fa-chevron-up"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "_instructions": "Add your work experience here. Copy the experience object for each job.",
+  "sectionTitle": "Professional Experience",
+  "experiences": [
+    {
+      "title": "Research Analyst Intern",
+      "company": "DAViSE Lab, NIT Delhi",
+      "period": "Jun – Jul 2026",
+      "location": "",
+      "description": "Conducting applied CV-for-healthcare research at DAVISE Lab (NIT Delhi); investigating novel problem formulations in clinical computer vision through literature review, problem scoping, and early-stage experimentation under faculty guidance. Exploring automated visual analysis techniques applicable to real-world clinical environments within the smart healthcare domain.",
+      "responsibilities": [
+        "Conducting applied CV-for-healthcare research at DAVISE Lab (NIT Delhi); investigating novel problem formulations in clinical computer vision through literature review, problem scoping, and early-stage experimentation under faculty guidance",
+        "Exploring automated visual analysis techniques applicable to real-world clinical environments within the smart healthcare domain"
+      ]
+    },
+    {
+      "title": "Generative AI Engineer Intern",
+      "company": "F1Jobs.io",
+      "period": "May – Jul 2025",
+      "location": "",
+      "description": "Architected end-to-end GenAI pipelines for semantic job-matching and automated candidate screening using LangChain-based agentic workflows with vector database semantic search. Designed prompt engineering strategies and hallucination mitigation checks ensuring output reliability in a user-facing recruitment product.",
+      "responsibilities": [
+        "Architected end-to-end GenAI pipelines for semantic job-matching and automated candidate screening using LangChain-based agentic workflows with vector database semantic search",
+        "Designed prompt engineering strategies and hallucination mitigation checks ensuring output reliability in a user-facing recruitment product"
+      ]
+    },
+    {
+      "title": "Full Stack Engineer Intern",
+      "company": "NeuraScribe.ai",
+      "period": "Jun – Aug 2024",
+      "location": "",
+      "description": "Developed AI-powered transcription and note-generation features using LLM APIs; built responsive frontend interfaces and RESTful backend services in a production SaaS environment. Contributed to cloud infrastructure provisioning, deployment pipeline optimisation, and cross-functional product iteration cycles.",
+      "responsibilities": [
+        "Developed AI-powered transcription and note-generation features using LLM APIs; built responsive frontend interfaces and RESTful backend services in a production SaaS environment",
+        "Contributed to cloud infrastructure provisioning, deployment pipeline optimisation, and cross-functional product iteration cycles"
+      ]
+    },
+    {
+      "title": "Joint General Secretary / Joint Head of Promotions",
+      "company": "IEEE AESS – MUJ",
+      "period": "Jan 2025 – Present",
+      "location": "",
+      "description": "Coordinate chapter operations, events, and outreach strategy; bridge technical and administrative functions across the society, amplifying engagement at Manipal University Jaipur.",
+      "responsibilities": [
+        "Coordinate chapter operations, events, and outreach strategy; bridge technical and administrative functions across the society, amplifying engagement at Manipal University Jaipur"
+      ]
+    }
+  ]
+}

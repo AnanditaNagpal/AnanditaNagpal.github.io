@@ -1,0 +1,38 @@
+{
+  "_instructions": "Add your education and certifications here.",
+  "sectionTitle": "Education & Certifications",
+  "certificationsTitle": "Certifications",
+  "education": [
+    {
+      "degree": "B.Tech",
+      "school": "Manipal University Jaipur",
+      "institution": "Manipal University Jaipur",
+      "period": "Aug 2023 – May 2027",
+      "details": "",
+      "description": ""
+    }
+  ],
+  "certifications": [
+    {
+      "title": "Certificate of Excellence in Research & Innovation",
+      "name": "Certificate of Excellence in Research & Innovation",
+      "issuer": "Dept. of CCE, MUJ",
+      "date": "Jul–Dec 2025",
+      "icon": "fas fa-certificate"
+    },
+    {
+      "title": "Dean's Excellence Award",
+      "name": "Dean's Excellence Award",
+      "issuer": "Manipal University Jaipur",
+      "date": "",
+      "icon": "fas fa-certificate"
+    },
+    {
+      "title": "Microsoft Power BI Workshop",
+      "name": "Microsoft Power BI Workshop",
+      "issuer": "Office Master",
+      "date": "Jun 2024",
+      "icon": "fas fa-certificate"
+    }
+  ]
+}
